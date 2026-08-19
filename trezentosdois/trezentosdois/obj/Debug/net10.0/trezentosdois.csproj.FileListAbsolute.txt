@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\bin\Debug\net10.0\trezentosdois.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\bin\Debug\net10.0\trezentosdois.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\bin\Debug\net10.0\trezentosdois.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\bin\Debug\net10.0\trezentosdois.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\bin\Debug\net10.0\trezentosdois.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\obj\Debug\net10.0\trezentosdois.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\obj\Debug\net10.0\trezentosdois.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\obj\Debug\net10.0\trezentosdois.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\obj\Debug\net10.0\trezentosdois.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\obj\Debug\net10.0\trezentosdois.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\obj\Debug\net10.0\refint\trezentosdois.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\obj\Debug\net10.0\trezentosdois.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\obj\Debug\net10.0\trezentosdois.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\trezentosdois\trezentosdois\obj\Debug\net10.0\ref\trezentosdois.dll

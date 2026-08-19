@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\bin\Debug\net10.0\cincum.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\bin\Debug\net10.0\cincum.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\bin\Debug\net10.0\cincum.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\bin\Debug\net10.0\cincum.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\bin\Debug\net10.0\cincum.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\obj\Debug\net10.0\cincum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\obj\Debug\net10.0\cincum.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\obj\Debug\net10.0\cincum.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\obj\Debug\net10.0\cincum.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\obj\Debug\net10.0\cincum.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\obj\Debug\net10.0\refint\cincum.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\obj\Debug\net10.0\cincum.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\obj\Debug\net10.0\cincum.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\cincum\cincum\obj\Debug\net10.0\ref\cincum.dll

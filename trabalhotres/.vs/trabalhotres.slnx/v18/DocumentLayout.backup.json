@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fatec-ams-ds1\\Documents\\PAL\\trabalhotres\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A7FA0B1-2AB6-4096-992A-067BA376FB2B}|trabalhotres\\trabalhotres.csproj|c:\\users\\fatec-ams-ds1\\documents\\pal\\trabalhotres\\trabalhotres\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A7FA0B1-2AB6-4096-992A-067BA376FB2B}|trabalhotres\\trabalhotres.csproj|solutionrelative:trabalhotres\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fatec-ams-ds1\\Documents\\PAL\\trabalhotres\\trabalhotres\\Program.cs",
+              "RelativeDocumentMoniker": "trabalhotres\\Program.cs",
+              "ToolTip": "C:\\Users\\fatec-ams-ds1\\Documents\\PAL\\trabalhotres\\trabalhotres\\Program.cs",
+              "RelativeToolTip": "trabalhotres\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T18:21:20.364Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

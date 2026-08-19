@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\bin\Debug\net10.0\parimpar.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\bin\Debug\net10.0\parimpar.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\bin\Debug\net10.0\parimpar.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\bin\Debug\net10.0\parimpar.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\bin\Debug\net10.0\parimpar.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\obj\Debug\net10.0\parimpar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\obj\Debug\net10.0\parimpar.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\obj\Debug\net10.0\parimpar.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\obj\Debug\net10.0\parimpar.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\obj\Debug\net10.0\parimpar.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\obj\Debug\net10.0\refint\parimpar.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\obj\Debug\net10.0\parimpar.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\obj\Debug\net10.0\parimpar.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\parimpar\parimpar\obj\Debug\net10.0\ref\parimpar.dll

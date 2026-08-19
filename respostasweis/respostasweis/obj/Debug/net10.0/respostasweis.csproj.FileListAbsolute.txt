@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\bin\Debug\net10.0\respostasweis.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\bin\Debug\net10.0\respostasweis.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\bin\Debug\net10.0\respostasweis.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\bin\Debug\net10.0\respostasweis.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\bin\Debug\net10.0\respostasweis.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\obj\Debug\net10.0\respostasweis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\obj\Debug\net10.0\respostasweis.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\obj\Debug\net10.0\respostasweis.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\obj\Debug\net10.0\respostasweis.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\obj\Debug\net10.0\respostasweis.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\obj\Debug\net10.0\refint\respostasweis.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\obj\Debug\net10.0\respostasweis.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\obj\Debug\net10.0\respostasweis.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\respostasweis\respostasweis\obj\Debug\net10.0\ref\respostasweis.dll

@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\bin\Debug\net10.0\trabalhotres.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\bin\Debug\net10.0\trabalhotres.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\bin\Debug\net10.0\trabalhotres.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\bin\Debug\net10.0\trabalhotres.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\bin\Debug\net10.0\trabalhotres.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\obj\Debug\net10.0\trabalhotres.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\obj\Debug\net10.0\trabalhotres.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\obj\Debug\net10.0\trabalhotres.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\obj\Debug\net10.0\trabalhotres.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\obj\Debug\net10.0\trabalhotres.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\obj\Debug\net10.0\refint\trabalhotres.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\obj\Debug\net10.0\trabalhotres.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\obj\Debug\net10.0\trabalhotres.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\trabalhotres\trabalhotres\obj\Debug\net10.0\ref\trabalhotres.dll

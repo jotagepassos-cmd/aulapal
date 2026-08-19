@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\bin\Debug\net10.0\espartanos.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\bin\Debug\net10.0\espartanos.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\bin\Debug\net10.0\espartanos.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\bin\Debug\net10.0\espartanos.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\bin\Debug\net10.0\espartanos.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\obj\Debug\net10.0\espartanos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\obj\Debug\net10.0\espartanos.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\obj\Debug\net10.0\espartanos.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\obj\Debug\net10.0\espartanos.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\obj\Debug\net10.0\espartanos.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\obj\Debug\net10.0\refint\espartanos.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\obj\Debug\net10.0\espartanos.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\obj\Debug\net10.0\espartanos.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\espartanos\obj\Debug\net10.0\ref\espartanos.dll
