@@ -1,0 +1,15 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\obj\Debug\net10.0\nove.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\obj\Debug\net10.0\nove.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\obj\Debug\net10.0\nove.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\obj\Debug\net10.0\nove.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\obj\Debug\net10.0\nove.sourcelink.json
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\bin\Debug\net10.0\nove.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\bin\Debug\net10.0\nove.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\bin\Debug\net10.0\nove.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\bin\Debug\net10.0\nove.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\bin\Debug\net10.0\nove.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\obj\Debug\net10.0\nove.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\obj\Debug\net10.0\refint\nove.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\obj\Debug\net10.0\nove.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\obj\Debug\net10.0\nove.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\nove\nove\obj\Debug\net10.0\ref\nove.dll

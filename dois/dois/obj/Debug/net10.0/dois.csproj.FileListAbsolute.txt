@@ -1,0 +1,15 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\bin\Debug\net10.0\dois.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\bin\Debug\net10.0\dois.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\bin\Debug\net10.0\dois.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\bin\Debug\net10.0\dois.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\bin\Debug\net10.0\dois.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\obj\Debug\net10.0\dois.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\obj\Debug\net10.0\dois.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\obj\Debug\net10.0\dois.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\obj\Debug\net10.0\dois.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\obj\Debug\net10.0\dois.sourcelink.json
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\obj\Debug\net10.0\dois.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\obj\Debug\net10.0\refint\dois.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\obj\Debug\net10.0\dois.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\obj\Debug\net10.0\dois.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\dois\dois\obj\Debug\net10.0\ref\dois.dll

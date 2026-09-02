@@ -1,0 +1,15 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\bin\Debug\net10.0\uili2.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\bin\Debug\net10.0\uili2.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\bin\Debug\net10.0\uili2.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\bin\Debug\net10.0\uili2.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\bin\Debug\net10.0\uili2.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\obj\Debug\net10.0\uili2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\obj\Debug\net10.0\uili2.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\obj\Debug\net10.0\uili2.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\obj\Debug\net10.0\uili2.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\obj\Debug\net10.0\uili2.sourcelink.json
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\obj\Debug\net10.0\uili2.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\obj\Debug\net10.0\refint\uili2.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\obj\Debug\net10.0\uili2.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\obj\Debug\net10.0\uili2.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\uili2\uili2\obj\Debug\net10.0\ref\uili2.dll

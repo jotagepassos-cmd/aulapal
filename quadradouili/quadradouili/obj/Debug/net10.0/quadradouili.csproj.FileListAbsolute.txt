@@ -1,0 +1,15 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\bin\Debug\net10.0\quadradouili.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\bin\Debug\net10.0\quadradouili.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\bin\Debug\net10.0\quadradouili.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\bin\Debug\net10.0\quadradouili.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\bin\Debug\net10.0\quadradouili.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\obj\Debug\net10.0\quadradouili.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\obj\Debug\net10.0\quadradouili.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\obj\Debug\net10.0\quadradouili.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\obj\Debug\net10.0\quadradouili.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\obj\Debug\net10.0\quadradouili.sourcelink.json
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\obj\Debug\net10.0\quadradouili.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\obj\Debug\net10.0\refint\quadradouili.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\obj\Debug\net10.0\quadradouili.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\obj\Debug\net10.0\quadradouili.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\quadradouili\quadradouili\obj\Debug\net10.0\ref\quadradouili.dll

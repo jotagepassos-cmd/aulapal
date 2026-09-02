@@ -1,0 +1,15 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\bin\Debug\net10.0\cinco.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\bin\Debug\net10.0\cinco.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\bin\Debug\net10.0\cinco.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\bin\Debug\net10.0\cinco.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\bin\Debug\net10.0\cinco.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\obj\Debug\net10.0\cinco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\obj\Debug\net10.0\cinco.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\obj\Debug\net10.0\cinco.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\obj\Debug\net10.0\cinco.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\obj\Debug\net10.0\cinco.sourcelink.json
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\obj\Debug\net10.0\cinco.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\obj\Debug\net10.0\refint\cinco.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\obj\Debug\net10.0\cinco.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\obj\Debug\net10.0\cinco.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\cinco\cinco\obj\Debug\net10.0\ref\cinco.dll

@@ -1,0 +1,15 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\obj\Debug\net10.0\seven.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\obj\Debug\net10.0\seven.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\obj\Debug\net10.0\seven.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\obj\Debug\net10.0\seven.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\obj\Debug\net10.0\seven.sourcelink.json
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\bin\Debug\net10.0\seven.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\bin\Debug\net10.0\seven.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\bin\Debug\net10.0\seven.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\bin\Debug\net10.0\seven.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\bin\Debug\net10.0\seven.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\obj\Debug\net10.0\seven.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\obj\Debug\net10.0\refint\seven.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\obj\Debug\net10.0\seven.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\obj\Debug\net10.0\seven.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\seven\seven\obj\Debug\net10.0\ref\seven.dll

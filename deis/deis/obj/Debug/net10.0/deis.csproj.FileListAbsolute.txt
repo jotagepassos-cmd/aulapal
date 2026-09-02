@@ -1,0 +1,15 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\bin\Debug\net10.0\deis.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\bin\Debug\net10.0\deis.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\bin\Debug\net10.0\deis.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\bin\Debug\net10.0\deis.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\bin\Debug\net10.0\deis.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\obj\Debug\net10.0\deis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\obj\Debug\net10.0\deis.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\obj\Debug\net10.0\deis.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\obj\Debug\net10.0\deis.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\obj\Debug\net10.0\deis.sourcelink.json
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\obj\Debug\net10.0\deis.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\obj\Debug\net10.0\refint\deis.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\obj\Debug\net10.0\deis.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\obj\Debug\net10.0\deis.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\deis\deis\obj\Debug\net10.0\ref\deis.dll

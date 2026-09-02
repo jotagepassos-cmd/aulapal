@@ -1,0 +1,15 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\bin\Debug\net10.0\seiws.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\bin\Debug\net10.0\seiws.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\bin\Debug\net10.0\seiws.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\bin\Debug\net10.0\seiws.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\bin\Debug\net10.0\seiws.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\obj\Debug\net10.0\seiws.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\obj\Debug\net10.0\seiws.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\obj\Debug\net10.0\seiws.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\obj\Debug\net10.0\seiws.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\obj\Debug\net10.0\seiws.sourcelink.json
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\obj\Debug\net10.0\seiws.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\obj\Debug\net10.0\refint\seiws.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\obj\Debug\net10.0\seiws.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\obj\Debug\net10.0\seiws.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\seiws\seiws\obj\Debug\net10.0\ref\seiws.dll

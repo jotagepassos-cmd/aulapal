@@ -1,0 +1,15 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\bin\Debug\net10.0\uilitres.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\bin\Debug\net10.0\uilitres.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\bin\Debug\net10.0\uilitres.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\bin\Debug\net10.0\uilitres.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\bin\Debug\net10.0\uilitres.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\obj\Debug\net10.0\uilitres.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\obj\Debug\net10.0\uilitres.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\obj\Debug\net10.0\uilitres.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\obj\Debug\net10.0\uilitres.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\obj\Debug\net10.0\uilitres.sourcelink.json
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\obj\Debug\net10.0\uilitres.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\obj\Debug\net10.0\refint\uilitres.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\obj\Debug\net10.0\uilitres.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\obj\Debug\net10.0\uilitres.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\uilitres\uilitres\obj\Debug\net10.0\ref\uilitres.dll

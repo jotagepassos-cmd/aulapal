@@ -1,0 +1,15 @@
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\bin\Debug\net10.0\tres.exe
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\bin\Debug\net10.0\tres.deps.json
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\bin\Debug\net10.0\tres.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\bin\Debug\net10.0\tres.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\bin\Debug\net10.0\tres.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\obj\Debug\net10.0\tres.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\obj\Debug\net10.0\tres.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\obj\Debug\net10.0\tres.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\obj\Debug\net10.0\tres.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\obj\Debug\net10.0\tres.sourcelink.json
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\obj\Debug\net10.0\tres.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\obj\Debug\net10.0\refint\tres.dll
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\obj\Debug\net10.0\tres.pdb
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\obj\Debug\net10.0\tres.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\PAL\tres\tres\obj\Debug\net10.0\ref\tres.dll
