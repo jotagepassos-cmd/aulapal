@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\fatec-ams-ds1\\Documents\\PAL\\seven\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1D2D1205-1178-BB45-AF67-9B1174DE7706}|seven\\seven.csproj|c:\\users\\fatec-ams-ds1\\documents\\pal\\seven\\seven\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1D2D1205-1178-BB45-AF67-9B1174DE7706}|seven\\seven.csproj|solutionrelative:seven\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fatec-ams-ds1\\Documents\\PAL\\seven\\seven\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:seven\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,7 +24,7 @@
               "RelativeDocumentMoniker": "seven\\Program.cs",
               "ToolTip": "C:\\Users\\fatec-ams-ds1\\Documents\\PAL\\seven\\seven\\Program.cs",
               "RelativeToolTip": "seven\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-02T16:39:46.079Z",
               "EditorCaption": ""

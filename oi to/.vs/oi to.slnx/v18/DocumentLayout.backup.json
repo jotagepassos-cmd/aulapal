@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\fatec-ams-ds1\\Documents\\PAL\\oi to\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AA272A7A-C201-44E0-B0B2-640350578D71}|oi to\\oi to.csproj|c:\\users\\fatec-ams-ds1\\documents\\pal\\oi to\\oi to\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA272A7A-C201-44E0-B0B2-640350578D71}|oi to\\oi to.csproj|solutionrelative:oi to\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{035C85BA-5177-2196-428F-69E1BF6FD493}|oi to\\oi to.csproj|c:\\users\\fatec-ams-ds1\\documents\\pal\\oi to\\oi to\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{035C85BA-5177-2196-428F-69E1BF6FD493}|oi to\\oi to.csproj|solutionrelative:oi to\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,7 +24,7 @@
               "RelativeDocumentMoniker": "oi to\\Program.cs",
               "ToolTip": "C:\\Users\\fatec-ams-ds1\\Documents\\PAL\\oi to\\oi to\\Program.cs",
               "RelativeToolTip": "oi to\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-02T16:52:13.716Z",
               "EditorCaption": ""
