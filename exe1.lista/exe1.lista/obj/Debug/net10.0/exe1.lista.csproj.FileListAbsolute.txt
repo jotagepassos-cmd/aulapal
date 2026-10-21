@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\bin\Debug\net10.0\exe1.lista.exe
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\bin\Debug\net10.0\exe1.lista.deps.json
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\bin\Debug\net10.0\exe1.lista.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\bin\Debug\net10.0\exe1.lista.dll
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\bin\Debug\net10.0\exe1.lista.pdb
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\obj\Debug\net10.0\exe1.lista.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\obj\Debug\net10.0\exe1.lista.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\obj\Debug\net10.0\exe1.lista.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\obj\Debug\net10.0\exe1.lista.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\obj\Debug\net10.0\exe1.lista.dll
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\obj\Debug\net10.0\refint\exe1.lista.dll
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\obj\Debug\net10.0\exe1.lista.pdb
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\obj\Debug\net10.0\exe1.lista.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\aulas\PAL\exe1.lista\exe1.lista\obj\Debug\net10.0\ref\exe1.lista.dll
